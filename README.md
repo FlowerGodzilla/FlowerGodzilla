@@ -7,7 +7,6 @@ I’m an undergraduate student pursuing a Bachelor's in Computer Science and Eng
 
 * 🌍 Based in Tamil Nadu, India
 * ✉️ Contact: [harishkr12122003@gmail.com](mailto:harishkr12122003@gmail.com)
-* 🧠 Currently learning to be a Solutions Architect
 
 ### Skills
 
