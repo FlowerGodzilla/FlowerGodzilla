@@ -5,7 +5,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 I’m an undergraduate student pursuing a Bachelor's in Computer Science and Engineering. I have a strong passion for technology, particularly in areas such as AI, web development, and IoT. I’m proficient in languages like Python, Java, and C++, and have hands-on experience with frameworks and tools such as React, Node.js, and OpenAI Gym. I enjoy tackling problems and learning new technologies, and I thrive in collaborative environments. My goal is to apply my skills in real-world projects and continuously grow as a developer.
 
-* 🌍 Based in Tamil Nadu, India
+* 🌍 Based in India
 * ✉️ Contact: [harishkr12122003@gmail.com](mailto:harishkr12122003@gmail.com)
 
 ### Skills
